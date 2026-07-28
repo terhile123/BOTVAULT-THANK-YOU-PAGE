@@ -1,0 +1,6 @@
+{
+  "name": "BotVaultFX Thank You Page",
+  "description": "Post-purchase confirmation and onboarding thank-you page for BotVaultFX Forex Expert Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
